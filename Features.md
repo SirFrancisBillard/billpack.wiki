@@ -4,7 +4,7 @@ List of all gameplay elements in Billpack.
 
 ## Magic
 
-We have a whole other page for this: .
+We have a whole other page for this .
 
 ## Golden Tools
 
