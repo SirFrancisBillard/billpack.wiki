@@ -1,0 +1,19 @@
+# Features
+
+List of all gameplay elements in Billpack.
+
+## Magic
+
+We have a whole other page for this: .
+
+## Golden Tools
+
+Gold tools were kinda shit. In Billpack, however, they are slightly less shit. Hooray!
+
+**Golden Pickaxes** now mine entire veins of coal instead of one at a time.
+
+**Golden Axes** now chop the whole tree at once.
+
+## Auto-Replanting
+
+When a seed is dropped onto suitable farmland, it will automatically be placed.
