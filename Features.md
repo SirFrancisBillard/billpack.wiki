@@ -14,6 +14,12 @@ Gold tools were kinda shit. In Billpack, however, they are slightly less shit. H
 
 **Golden Axes** now chop the whole tree at once.
 
-## Auto-Replanting
+## Miscellaneous
+
+### Auto-Replanting
 
 When a seed is dropped onto suitable farmland, it will automatically be placed.
+
+### Tree Shearing
+
+Stripping logs will often drop paper.
