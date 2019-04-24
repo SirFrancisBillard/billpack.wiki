@@ -24,6 +24,20 @@ Ask anyone and they'll tell you, most of Billpack is in the mobs. Not anyone, I 
 
 ## Nether
 
+**Nether Creeper** - Charged creeper that spawns naturally in the Nether. Look the fuck out!
+
+**Traveling Merchant** - Sells various interesting items.
+
+**Killer Bunny** - Hits way harder than you'd expect.
+
 ## Bosses
 
-### Pumpking
+**Giant Slime** - Huge fucking slime. Easiest boss. Summoned by dropping a Gooey Glove on a magic altar.
+
+**Frost Queen** - Crazy bitch that spawns naturally in snow biomes. Really easy.
+
+**Pumpking** - Mid-tier horseman boss armed with a bow. Summoned by dropping a Cursed Pie on a magic altar.
+
+**Ben Shapiro** - Easy mid-tier boss that can be easily cheesed. Look out for the Facts & Logic! Summoned by dropping a Star of David on a magic altar.
+
+**Cultists** - Mid-to-high tier group boss that can be a real pain in the ass. Summoned by dropping a Totem of Undying into lava.
